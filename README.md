@@ -77,6 +77,8 @@ backups.
 | `PORT` | `8080` | HTTP port |
 | `POSTURE_PUBLIC_URL` | `http://localhost:8080` | The address people open, with `https://` behind your TLS proxy |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher. Give every product the same value |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `OPENASY_HOSTS` | | The install's hosts file, shared with Infrastructure and Logs (ADR 0052). The main page lists the servers in it with no posture scan, matched by name or address in host targets |
 | `POSTURE_INGEST_TOKEN` | | Lets CI send reports and nothing else. An API token with the editor role works too |
 | `POSTURE_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
